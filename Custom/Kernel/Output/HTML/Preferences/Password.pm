@@ -2,7 +2,7 @@
 # Copyright (C) 2001-2021 OTRS AG, https://otrs.com/
 # Copyright (C) 2012 Znuny GmbH, https://znuny.com/
 # --
-# $origin: Znuny - 5cbe89220a782870797d5675708c370cc41d0c61 - Kernel/Output/HTML/Preferences/Password.pm
+# $origin: Znuny - 783c196f147f43587a055b3f840f6b167d28c538 - Kernel/Output/HTML/Preferences/Password.pm
 # --
 # This software comes with ABSOLUTELY NO WARRANTY. For details, see
 # the enclosed file COPYING for license information (GPL). If you
@@ -251,8 +251,9 @@ sub Run {
 
     # set new password
     my $Success = $Self->{UserObject}->SetPassword(
-        UserLogin => $Param{UserData}->{UserLogin},
-        PW        => $Pw,
+        UserLogin     => $Param{UserData}->{UserLogin},
+        PW            => $Pw,
+        KeepSessionID => $Self->{SessionID},
     );
     return if !$Success;
 
