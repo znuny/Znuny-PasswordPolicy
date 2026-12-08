@@ -2,7 +2,7 @@
 # Copyright (C) 2001-2021 OTRS AG, https://otrs.com/
 # Copyright (C) 2012 Znuny GmbH, https://znuny.com/
 # --
-# $origin: znuny - afb87d82ac15d19c7a3ec2a7023e1166b53102eb - Kernel/Output/HTML/Layout.pm
+# $origin: znuny - 2aa9931e582147356ab6d3c8cc5428353654a1ea - Kernel/Output/HTML/Layout.pm
 # --
 # This software comes with ABSOLUTELY NO WARRANTY. For details, see
 # the enclosed file COPYING for license information (GPL). If you
